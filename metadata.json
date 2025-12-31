@@ -1,0 +1,5 @@
+{
+  "name": "Student Support & Community Platform",
+  "description": "A comprehensive student support and community engagement platform built with React, TypeScript, and Tailwind CSS. It features an interactive dashboard, student support hub, simulated emergency/blood services, simulated housing/rental listings, and an AI-powered chatbot assistant. Note: Firebase-specific backend features (Auth, Firestore for donors, housing, services) mentioned in the original Flutter request are simulated using local state in this React web application, as direct client-side Firebase integration would require a different architectural approach for a web SPA. The Gemini AI integration is fully functional via process.env.API_KEY.",
+  "requestFramePermissions": []
+}
